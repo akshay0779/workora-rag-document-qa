@@ -1,0 +1,62 @@
+[
+  {
+    "id": "KB-01",
+    "title": "Recovering Access When Two-Factor Authentication Codes Fail",
+    "category": "Authentication & Security",
+    "content": "If your authenticator app generates invalid one-time passcodes, verify your phone clock is synced to network time. You can also sign in using one of the ten single-use backup codes saved during enrollment or request an admin MFA reset."
+  },
+  {
+    "id": "KB-02",
+    "title": "Diagnosing SAML Single Sign-On Certificate Expiration",
+    "category": "Authentication & Security",
+    "content": "Team-wide login failures with 'SAML Signature Invalid' typically happen after an Identity Provider rotates its X.509 signing certificate. Upload the updated IdP metadata XML in Admin > Security > SSO to restore access immediately."
+  },
+  {
+    "id": "KB-03",
+    "title": "Resolving Duplicate Subscription Charges and Issuing Refunds",
+    "category": "Billing & Payments",
+    "content": "Double billing usually occurs when a user clicks Pay twice or retries after a 3DS timeout. Open Billing > Invoices, copy both invoice IDs, and submit a duplicate-charge refund; funds return within 3 to 5 business days."
+  },
+  {
+    "id": "KB-04",
+    "title": "Updating Card Details After Failed Renewal Payments",
+    "category": "Billing & Payments",
+    "content": "When an automatic renewal fails due to an expired credit card or insufficient funds, your workspace enters a 7-day grace period. Add a new payment method under Billing > Payment Methods to trigger an immediate retry."
+  },
+  {
+    "id": "KB-05",
+    "title": "Temporarily Suspending Your Plan During Extended Leave",
+    "category": "Billing & Payments",
+    "content": "Instead of terminating your account, workspace owners can pause billing for up to 90 days. All projects, datasets, and permissions remain preserved in read-only storage until you resume."
+  },
+  {
+    "id": "KB-06",
+    "title": "Handling HTTP 429 API Throttling and Exponential Backoff",
+    "category": "Developer API",
+    "content": "Each workspace is limited to 120 API requests per minute. When your integration receives HTTP 429 Too Many Requests, read the Retry-After header and implement jittered exponential backoff."
+  },
+  {
+    "id": "KB-07",
+    "title": "Verifying Webhook Signatures Using HMAC-SHA256",
+    "category": "Developer API",
+    "content": "Every outbound webhook carries an X-Signature header computed over the raw request body using your endpoint secret. Compare digests with constant-time equality before parsing JSON."
+  },
+  {
+    "id": "KB-08",
+    "title": "Permanent Account Deletion and GDPR Data Erasure",
+    "category": "Privacy & Compliance",
+    "content": "Under GDPR Article 17, verified account owners can request permanent removal of all personal profile data and uploaded artifacts. Erasure completes within 30 calendar days and cannot be undone."
+  },
+  {
+    "id": "KB-09",
+    "title": "Tracking Delayed Physical Shipments and Lost Parcels",
+    "category": "Hardware & Orders",
+    "content": "If carrier tracking remains stuck at 'Label Created' for more than 5 business days or marks a package delivered with nothing at your door, open a carrier trace within 30 days for a free replacement."
+  },
+  {
+    "id": "KB-10",
+    "title": "Troubleshooting Frozen PDF Exports in Safari",
+    "category": "Troubleshooting",
+    "content": "Large canvas reports may stall at 80% during client-side PDF rendering on Safari due to WebKit memory limits. Enable server-side PDF rendering in Preferences or export from Chrome or Firefox."
+  }
+]
