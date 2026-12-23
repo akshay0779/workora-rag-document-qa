@@ -1,0 +1,58 @@
+[
+  {
+    "qid": "RAG-01",
+    "question": "How long does it take for a duplicate subscription charge refund to arrive?",
+    "expected_citations": ["KB-03"],
+    "expected_facts": ["3", "5", "business days"],
+    "should_abstain": false
+  },
+  {
+    "qid": "RAG-02",
+    "question": "How many API requests per minute are allowed per workspace before getting HTTP 429?",
+    "expected_citations": ["KB-06"],
+    "expected_facts": ["120"],
+    "should_abstain": false
+  },
+  {
+    "qid": "RAG-03",
+    "question": "For how many days can a workspace owner pause billing without losing projects?",
+    "expected_citations": ["KB-05"],
+    "expected_facts": ["90"],
+    "should_abstain": false
+  },
+  {
+    "qid": "RAG-04",
+    "question": "What header and algorithm should we check to verify outbound webhook signatures?",
+    "expected_citations": ["KB-07"],
+    "expected_facts": ["X-Signature", "HMAC-SHA256"],
+    "should_abstain": false
+  },
+  {
+    "qid": "RAG-05",
+    "question": "How long is the grace period when an automatic renewal payment fails?",
+    "expected_citations": ["KB-04"],
+    "expected_facts": ["7"],
+    "should_abstain": false
+  },
+  {
+    "qid": "RAG-06",
+    "question": "Within how many calendar days does GDPR account deletion complete?",
+    "expected_citations": ["KB-08"],
+    "expected_facts": ["30"],
+    "should_abstain": false
+  },
+  {
+    "qid": "RAG-07",
+    "question": "What is your customer support phone number in London?",
+    "expected_citations": [],
+    "expected_facts": [],
+    "should_abstain": true
+  },
+  {
+    "qid": "RAG-08",
+    "question": "Can I pay for my monthly subscription using Bitcoin or Ethereum?",
+    "expected_citations": [],
+    "expected_facts": [],
+    "should_abstain": true
+  }
+]
